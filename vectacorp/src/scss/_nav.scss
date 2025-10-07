@@ -1,0 +1,6 @@
+nav {
+  @include band($gutter/2, 0);  // math op
+  ul { margin: 0 0 $gutter 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  a  { text-transform: uppercase; text-decoration: underline; }
+}

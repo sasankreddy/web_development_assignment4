@@ -1,0 +1,9 @@
+# dependencies
+node_modules/
+
+# Sass cache (if any)
+.sass-cache/
+
+# OS junk
+.DS_Store
+Thumbs.db

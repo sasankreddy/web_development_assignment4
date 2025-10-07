@@ -1,0 +1,64 @@
+/* 1. External stylesheet: all rules live here */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 2em;
+  background: #EDEDED;
+
+  /* (moved from inline so your layout stays centered) */
+  width: 960px;
+  margin: 0 20px;
+}
+
+/* 3. Type selector on headings: color + full-width bottom border */
+h1, h2 {
+  color: #2C3E50;
+  border-bottom: 1px solid #929CA4;
+  padding-bottom: 0.25em;
+}
+
+/* 4. First letter of the first paragraph in the page */
+body p:first-of-type::first-letter {
+  font-size: 30px;
+}
+
+/* 5. .solution titles */
+.solution {
+  color: #CC1C0D;
+  font-weight: bold;
+}
+
+/* 6. Testimonials (multiple element selector) */
+#testimonial1,
+#testimonial2 {
+  font-style: italic;
+  margin-left: 50px;   /* indent */
+}
+
+/* 7. Attribute selector for external links starting with http */
+a[href^="http"]:link {
+  color: #0066cc;
+  text-decoration: none;
+}
+a[href^="http"]:visited {
+  color: #551a8b;
+  text-decoration: none;
+}
+a[href^="http"]:hover {
+  color: #cc0000;
+  text-decoration: underline;
+}
+a[href^="http"]:active {
+  color: #ff6600;
+  text-decoration: underline;
+}
+
+/* 8–10. Management team list (no bullets; first blue; last red) */
+#management {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.5em 0;
+}
+#management li:first-child { color: blue; }
+#management li:last-child  { color: red; }  

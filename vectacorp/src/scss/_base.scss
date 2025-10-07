@@ -1,0 +1,4 @@
+html, body { margin:0; padding:0; }
+header, footer { @include band($gutter, 0); }
+h1, h2, h3, h4 { margin: $gutter 0; }
+img { max-width: 100%; height: auto; }
